@@ -1,0 +1,27 @@
+/* Estilos para página de detalhes do evento */
+.detalhes-container {
+    max-width: 480px;
+    margin: 48px auto;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 6px 32px rgba(25, 118, 210, 0.13);
+    padding: 36px 28px;
+}
+.detalhes-container h2 {
+    color: #1976d2;
+    margin-bottom: 18px;
+    text-align: center;
+}
+.detalhes-container p {
+    font-size: 1.1rem;
+    color: #222;
+    margin-bottom: 12px;
+}
+.detalhes-voltar {
+    display: block;
+    margin: 24px auto 0 auto;
+    text-align: center;
+    color: #1976d2;
+    text-decoration: underline;
+    font-weight: 500;
+}

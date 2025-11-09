@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<!-- Tópicos importantes: Estrutura principal, links de navegação, inclusão de CSS global -->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>TechEvents</title>
+	<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+	<!-- Cabeçalho principal com navegação -->
+	<header>
+		<div class="container">
+			<div class="header-flex" style="justify-content: space-between; align-items: center;">
+				<h1 style="margin:0; font-size:2rem;">TechEvents</h1>
+				<nav>
+					<ul>
+						<li><a href="#home">Início</a></li>
+						<li><a href="cadastro.html">Cadastre seu evento</a></li>
+						<li><a href="login.html">Login</a></li>
+					</ul>
+				</nav>
+			</div>
+		</div>
+	</header>
+	<!-- Carousel Section -->
+	<div class="carousel-container">
+	<!-- Carrossel de imagens: mostra banners dos eventos, navegação automática e manual -->
+		<button class="carousel-button carousel-button--left" aria-label="Anterior">&#10094;</button>
+		<div class="carousel-track-container">
+			<ul class="carousel-track">
+				<li class="carousel-slide current-slide"><img src="imagens/corrocel1.png" alt="Corrocel 1"></li>
+				<li class="carousel-slide"><img src="imagens/corrocel2.jpg" alt="Corrocel 2"></li>
+				<li class="carousel-slide"><img src="imagens/corrocel3.jpg" alt="Corrocel 3"></li>
+			</ul>
+		</div>
+		<button class="carousel-button carousel-button--right" aria-label="Próximo">&#10095;</button>
+	</div>
+
+	<main>
+	<!-- Seções de eventos: cada section representa um evento com imagem, título, detalhes e botões de ação -->
+		<div class="cta-sections" style="width:98vw;max-width:1100px;margin:2rem auto;">
+			<section class="cta-section">
+				<div class="cta-content">
+					<img src="imagens/img1.png" alt="Tech Summit 2025" class="cta-img">
+					<div class="cta-text">
+						<h2>Tech Summit 2025</h2>
+						<p>O maior evento de tecnologia do ano!</p>
+						<ul class="cta-details">
+							<li><strong>Data:</strong> 15/12/2025</li>
+							<li><strong>Local:</strong> Centro de Convenções SP</li>
+						</ul>
+						<div class="cta-btn-group">
+							<a href="detalhes-techsummit2025.html" class="btn-cta">Ver detalhes</a>
+							<a href="login.html" class="btn-cta">Garantir ingresso</a>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="cta-section">
+				<div class="cta-content">
+					<img src="imagens/img2.png" alt="Dev Experience 2026" class="cta-img">
+					<div class="cta-text">
+						<h2>ORB Tecnologia 2026</h2>
+						<p>Um evento inovador para desenvolvedores!</p>
+						<ul class="cta-details">
+							<li><strong>Data:</strong> 10/03/2026</li>
+							<li><strong>Local:</strong> Auditorio do Instituto Federal - Campus Ceres</li>
+						</ul>
+						<div class="cta-btn-group">
+							<a href="detalhes-devexperience2026.html" class="btn-cta">Ver detalhes</a>
+							<a href="login.html" class="btn-cta">Garantir ingresso</a>
+						</div>
+					</div>
+				</div>
+			</section>
+		</div>
+	</main>
+
+	<footer>
+	<!-- Rodapé padrão do site -->
+		<div class="container">
+			<p>&copy; 2025 Tech Ingressos. Todos os direitos reservados.</p>
+		</div>
+	</footer>
+	<script src="js/carousel.js"></script>
+	<!-- Script do carrossel: controla transição automática e botões -->
+</body>
+</html>
